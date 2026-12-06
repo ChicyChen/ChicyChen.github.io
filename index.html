@@ -22,19 +22,11 @@
                 <p class="name" style="text-align: center;">
                   Siyi (Stella) Chen
                 </p>
-                <p>I am a PhD student in Electrical and Computer Engineering at <a href="https://cse.engin.umich.edu/">University of Michigan-Ann Arbor</a> (2022 - Present), advised by Prof. <a href="https://qingqu.engin.umich.edu/">Qing Qu</a>.
+                <p>
+                  I am a PhD student in Electrical and Computer Engineering at the University of Michigan. I work on <strong>physical AI and generative AI</strong>, from model internals to system-level design. Along the way, I have spent time as a research intern at NVIDIA and Sony AI, working on robotics and generative models.
                 </p>
                 <p>
-                    I develop multimodal and physical AI systems that can perceive, reason, generate, and act. My research spans diffusion models, vision-language models, and agentic robotics, with an emphasis on making them more controllable, interpretable, and reliable in real-world settings.
-                </p>
-                <p>
-                  Through industry internships, I have worked at <a href="https://research.nvidia.com/labs/lpr/">NVIDIA's Learning and Perception Research Group</a> with core mentors <a href="https://scholar.google.ca/citations?user=zeS5UJEAAAAJ&hl=en">Jonathan Trembly</a>, <a href="https://scholar.google.com/citations?user=i9-GzNYAAAAJ&hl=en">Valts Blukis</a>, and <a href="https://scholar.google.ca/citations?user=_bKTUqAAAAAJ&hl=en">Stan Birchfield</a>, and at <a href="https://ai.sony/">Sony AI America</a>'s Vision Foundation Model and Generative AI Team with <a href="https://weiming.me/">Weiming Zhuang</a>, <a href="https://zlijingtao.github.io/">Jingtao Li</a>, and <a href="https://sites.google.com/view/lingjuan-lyu/home">Lingjuan Lv</a>.
-                </p>
-                <p>
-                  Prior to my PhD, I received a B.S.E. in Computer Science from <a href="https://cse.engin.umich.edu/">University of Michigan-Ann Arbor</a>, with a minor in Mathematics, and a B.S.E. in Electrical and Computer Engineering from <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>. During my undergraduate studies, I worked with Prof. <a href="https://web.eecs.umich.edu/~fouhey/">David Fouhey</a> and Dr. <a href="https://jasonqsy.github.io/">Shengyi Qian</a> on 3D computer vision.
-                </p>
-                <p style="margin: 1em 0; padding: 12px 16px; background-color: #fff8e1; border-left: 4px solid #f09228; border-radius: 2px; text-align: center;">
-                  I am looking for <span class="highlight"><strong>full-time</strong></span> opportunities that start <span class="highlight"><strong>later than January 2027</strong></span>. Feel free to <a href="mailto:siyich@umich.edu">reach out</a>, thank you!
+                  Before my PhD, I earned a B.S.E. in Computer Science with a minor in Mathematics from the University of Michigan, and a B.S.E. in Electrical and Computer Engineering from Shanghai Jiao Tong University.
                 </p>
                 <p style="text-align:center">
                   <a href="mailto:siyich@umich.edu">Email</a> &nbsp;/&nbsp;
@@ -116,7 +108,7 @@
                 <img src="nvidia_logo.png" alt="NVIDIA Logo" width="140">
               </td>
               <td width="60%" valign="left">
-                <b>NVIDIA, Learning and Perception Research Group</b>, 06/2026 - Present.<br>
+                <b>NVIDIA, Learning and Perception Research Group</b>, 06/2026 - 08/2026.<br>
                 <br>
                 Research Intern.<br>
                 <br>
@@ -366,19 +358,61 @@
               </td>
             </tr>
 
-            <tr class="publication-item" data-domains="agentic post-training vlm">
+            <tr class="publication-item" data-domains="agentic vlm">
               <td style="padding:20px;width:40%;vertical-align:middle">
-                <img src="images/probe-teaser.png" alt="PROBE framework overview" width="350">
+                <img src="images/agentic-geometric-perception-teaser.png" alt="Agentic Geometric Perception: visual examples of adaptive geometric reasoning" width="350">
+              </td>
+              <td width="60%" valign="middle">
+                <a href="https://agentic-geometric-perception.github.io/">
+                  <span class="papertitle">Agentic Geometric Perception</span>
+                </a>
+                <br>
+                <a href="https://seokju-cho.github.io">Seokju Cho</a>,
+                <a href="https://chanh.ee">Chan Hee Song</a>,
+                <a href="https://research.nvidia.com/person/abhishek-badki">Abhishek Badki</a>,
+                <a href="https://suhangpro.github.io">Hang Su</a>,
+                <a href="https://wenbowen123.github.io">Bowen Wen</a>,
+                <a href="https://ryohachiuma.github.io">Ryo Hachiuma</a>,
+                <a href="https://byungkwanlee.github.io/ByungKwanLee-CV/">Byung-Kwan Lee</a>,
+                <a href="https://chicychen.github.io"><strong>Siyi Chen</strong></a>,
+                <a href="https://research.nvidia.com/person/valts-blukis">Valts Blukis</a>,
+                <a href="https://www.ca-joe-yang.com/">Chiao-An Yang</a>,
+                <a href="https://sifeiliu.net">Sifei Liu</a>,
+                <a href="https://sbirchfield.github.io">Stan Birchfield</a>,
+                <a href="https://jankautz.com">Jan Kautz</a>,
+                <a href="https://cvlab.kaist.ac.kr">Seungryong Kim</a>,
+                <a href="https://vllab.ee.ntu.edu.tw/ycwang.html">Yu-Chiang Frank Wang</a>,
+                <a href="https://minhungchen.netlify.app">Min-Hung Chen</a>
+                <br>
+                <em>Preprint</em>, 2026
+                <br>
+                <a href="https://agentic-geometric-perception.github.io/">website</a> /
+                <a href="https://github.com/NVlabs/SpatialClaw/tree/main/agentic_geometric_perception">code</a> /
+                <a href="https://arxiv.org/abs/2612.06322">paper</a>
+                <p>
+                  We introduce agentic geometric perception, where a coding agent writes, executes,
+                  and refines programs tailored to each input using existing vision models as tools.
+                  Without task-specific training, it outperforms the strongest existing method in
+                  15 of 16 benchmark settings across 12 geometric perception tasks.
+                </p>
+              </td>
+            </tr>
+
+            <tr class="publication-item" data-domains="agentic vlm">
+              <td style="padding:20px;width:40%;vertical-align:middle">
+                <img src="images/mg-vqa-teaser.png" alt="MG-VQA simulation environment and benchmark overview" width="350">
               </td>
               <td width="60%" valign="middle">
                 <a href="https://arxiv.org/abs/2608.17129">
                   <span class="papertitle">
-                    PROBE: Manipulation-Grounded Visual Question Answering with VLM Agents
+                    MG-VQA: Manipulation Grounded Visual Question Answering with VLMs
                   </span>
                 </a>
                 <br>
                 <a href="https://scholar.google.com/citations?user=rt6UWvgAAAAJ&hl=en">Vineet Bhat</a>,
+                <a href="https://mikacuy.github.io/">Mikaela Angelina Uy</a>,
                 <strong>Siyi Chen</strong>,
+                <a href="https://chanh.ee/">Chan Hee Song</a>,
                 <a href="https://scholar.google.com/citations?user=2nA9bVMAAAAJ&hl=en">Alex Zook</a>,
                 <a href="https://www.xuningyang.com/">Xuning Yang</a>,
                 <a href="https://sbirchfield.github.io/">Stan Birchfield</a>,
@@ -387,11 +421,13 @@
                 <br>
                 <em>Preprint</em>, 2026
                 <br>
+                <a href="https://github.com/vineet2104/MG-VQA">code &amp; benchmark</a> /
                 <a href="https://arxiv.org/abs/2608.17129">paper</a>
                 <p>
-                  We introduce manipulation-grounded visual question answering, where VLM agents
-                  must perceive and manipulate cluttered scenes to reveal hidden evidence before answering,
-                  together with PROBE-Sim, PROBE-Bench, and the PROBE-Agent finetuning recipe.
+                  We introduce MG-VQA-Bench, with 600 human-verified questions across four spatial reasoning tasks,
+                  and MG-VQA-Sim for revealing hidden evidence through manipulation. Evaluating eight VLMs,
+                  we show that physical interaction improves question answering in cluttered scenes,
+                  highlighting the need for persistent evidence gathering and recovery.
                 </p>
               </td>
             </tr>
